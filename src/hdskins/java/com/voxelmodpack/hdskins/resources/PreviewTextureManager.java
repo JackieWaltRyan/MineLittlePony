@@ -30,12 +30,16 @@ public class PreviewTextureManager {
     public PreviewTexture getPreviewTexture(ResourceLocation location, MinecraftProfileTexture.Type type, ResourceLocation def, @Nullable SkinManager.SkinAvailableCallback callback) {
 
         String key = type.name().toLowerCase(Locale.ROOT);
-
-        if (!textures.containsKey(key)) {
+        
+        MinecraftProfileTexture texture = textures.get(key);
+        
+        if (texture == null) {
+            texture = textures.get(type.name());
+        }
+        if (texture == null) {
             return null;
         }
 
-        MinecraftProfileTexture texture = textures.get(key);
         ISkinAvailableCallback buff = new ImageBufferDownloadHD(type, () -> {
             if (callback != null) {
                 callback.skinAvailable(type, location, new MinecraftProfileTexture(texture.getUrl(), Maps.newHashMap()));
