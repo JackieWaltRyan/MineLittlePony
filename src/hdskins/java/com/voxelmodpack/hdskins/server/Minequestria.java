@@ -25,7 +25,7 @@ import java.net.URI;
 import java.util.*;
 
 @ServerType("Minequestria")
-public class ValhallaSkinServer implements SkinServer {
+public class Minequestria implements SkinServer {
     private static final String API_PREFIX = "/api/v1";
 
     private static final Set<Feature> FEATURES = Sets.newHashSet(
@@ -41,7 +41,7 @@ public class ValhallaSkinServer implements SkinServer {
 
     private transient String accessToken;
 
-    public ValhallaSkinServer(String address) {
+    public Minequestria(String address) {
         this.address = address;
     }
 

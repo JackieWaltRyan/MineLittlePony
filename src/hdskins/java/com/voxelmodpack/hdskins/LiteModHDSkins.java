@@ -37,7 +37,7 @@ public class LiteModHDSkins implements InitCompleteListener, ViewportListener, C
 
     @Expose
     public List<SkinServer> skin_servers = Lists.newArrayList(
-            new ValhallaSkinServer("http://localhost:1125")
+            new Minequestria("http://localhost:1125")
     );
 
     @Expose

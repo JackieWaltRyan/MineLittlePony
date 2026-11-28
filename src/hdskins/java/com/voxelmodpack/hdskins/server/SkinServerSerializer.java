@@ -24,7 +24,7 @@ public class SkinServerSerializer implements JsonSerializer<SkinServer>, JsonDes
 
     public SkinServerSerializer() {
         // register default skin server types
-        addSkinServerType(ValhallaSkinServer.class);
+        addSkinServerType(Minequestria.class);
     }
 
     public void addSkinServerType(Class<? extends SkinServer> type) {
