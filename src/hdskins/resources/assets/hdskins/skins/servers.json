@@ -4,7 +4,7 @@
   "servers": [
     {
       "type": "Minequestria",
-      "address": "http://localhost:1125"
+      "address": "https://skins.mine.equestria.top"
     }
   ]
 }
