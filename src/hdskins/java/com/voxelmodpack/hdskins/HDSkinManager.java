@@ -138,7 +138,7 @@ public final class HDSkinManager implements IResourceManagerReloadListener {
         }, skinDownloadExecutor);
     }
 
-    public CompletableFuture> loadProfileTextures(GameProfile profile) {
+    public CompletableFuture<Map<Type, MinecraftProfileTexture>> loadProfileTextures(GameProfile profile) {
         if (profile == null || profile.getId() == null) {
             return CompletableFuture.completedFuture(Collections.emptyMap());
         }
